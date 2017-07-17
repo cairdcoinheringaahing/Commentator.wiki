@@ -8,7 +8,9 @@ Every symbol not recognized by the interpreter is ignored and doesn't have any a
 
 ## Memory
 
-Commentator uses two accumulators as a memory system. The accumulators hold a single numerical integer value, such as 100, between -∞ and ∞. Commands operate on the active accumulator, which can be changed through the use of the `<#` command. The active accumulator is referred to as `active` and the inactive as `inactive`
+Commentator uses twenty accumulators as a memory system. The accumulators hold a single numerical integer value, such as 100, between -∞ and ∞. Commands operate on the active accumulator, which can be changed through the use of the `<#` command. The active accumulator is referred to as `active` and the one directly to the left is referred to as `inactive`.
+
+The `inactive` is mainly used for mathematical operations.
 
 ## Commands
 
@@ -23,9 +25,10 @@ Commentator uses two accumulators as a memory system. The accumulators hold a si
 | `/*` | Resets active to 0 |
 | `*/` | Outputs active as a number |
 | `<!` | Floor divides active by inactive |
-| `<#` | Swaps active with inactive |
+| `{-` | Moves 1 place to the left along the accumulators |
 | `e#` | Negates active |
-| `{-` | XORs active with 1 |
+| `<#` | XORs active with 1 |
+| `-}` | Moves 1 place to the right along the accumulators |
 
 ## For loop
 
@@ -61,3 +64,12 @@ If a line of code begins with a `:` (after a newline), that line is only execute
     :*/
 
 which is a primality checker.
+
+## While Loop
+
+If a line of code begins with a `?` (after a newline), that line is executed until the active isn't 0. An example could be
+
+    //*/
+    ?*/
+
+which is a [Truth Machine](https://codegolf.stackexchange.com/questions/62732/implement-a-truth-machine)
