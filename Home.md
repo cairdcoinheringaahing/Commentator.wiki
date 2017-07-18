@@ -8,7 +8,7 @@ Every symbol not recognized by the interpreter is ignored and doesn't have any a
 
 ## Memory
 
-Commentator uses twenty accumulators as a memory system. The accumulators hold a single numerical integer value, such as 100, between -∞ and ∞. Commands operate on the active accumulator, which can be changed through the use of the `<#` command. The active accumulator is referred to as `active` and the one directly to the left is referred to as `inactive`.
+Commentator uses twenty accumulators as a memory system. The accumulators hold a single numerical integer value, such as 100, between -∞ and ∞. Commands operate on the active accumulator, which can be changed through the use of the `{-` and the `-}` commands. The active accumulator is referred to as `active` and the one directly to the left is referred to as `inactive`.
 
 The `inactive` is mainly used for mathematical operations.
 
