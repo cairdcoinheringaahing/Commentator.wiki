@@ -17,12 +17,12 @@ The `inactive` is mainly used for mathematical operations.
 | Command Symbol| Description   |
 |:-------------:|:-------------:|
 | `<space>` | Adds 1 to active |
-| `#`  | Converts active to a Unicode character and outputs it |
+| `/*`  | Converts active to a Unicode character and outputs it |
 | `%`  | Modulos active by the inactive |
 | `!`  | Multiplies active by inactive |
 | `//` | Adds the input to active |
 | `--` | Checks if active is a prime number |
-| `/*` | Resets active to 0 |
+| `#` | Resets active to 0 |
 | `*/` | Outputs active as a number |
 | `<!` | Floor divides active by inactive |
 | `{-` | Moves 1 place to the left along the accumulators |
@@ -36,7 +36,7 @@ If a line of code begins with a `;` (after a newline), that line is execute the 
 
 <pre>
           
-;*/#
+;*//*
 */
 </pre>
 
