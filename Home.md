@@ -35,9 +35,9 @@ The `inactive` is mainly used for mathematical operations.
 If a line of code begins with a `;` (after a newline), that line is execute the same number of times as the accumulator value. An example could be
 
 <pre>
-              
-    ;*/#
-    */
+          
+;*/#
+*/
 </pre>
 
 (the first line has 10 spaces)
