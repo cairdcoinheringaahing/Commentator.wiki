@@ -20,7 +20,7 @@ The `inactive` is mainly used for mathematical operations.
 | `/*`  | Converts active to a Unicode character and outputs it |
 | `%`  | Modulos active by the inactive |
 | `!`  | Multiplies active by inactive |
-| `//` | Adds the input to active |
+| `//` | Adds the input to active. If there isn't any more input, add the inactive to the active |
 | `--` | Checks if active is a prime number |
 | `#` | Resets active to 0 |
 | `*/` | Outputs active as a number |
