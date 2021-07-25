@@ -18,17 +18,17 @@ The `inactive` is mainly used for mathematical operations.
 |:-------------:|:-------------:|
 | `<space>` | Adds 1 to active |
 | `/*`  | Converts active to a Unicode character and outputs it |
-| `%`  | Modulos active by the inactive |
+| `%`  | Modulo active by the inactive |
 | `!`  | Multiplies active by inactive |
 | `//` | Adds the input to active. If there isn't any more input, add the inactive to the active |
 | `--` | Checks if active is a prime number |
 | `#` | Resets active to 0 |
 | `*/` | Outputs active as a number |
 | `<!` | Floor divides active by inactive |
-| `{-` | Moves 1 place to the left along the accumulators |
+| `{-` | Moves 1 place to the right along the accumulators |
 | `e#` | Negates active |
 | `<#` | XORs active with 1 |
-| `-}` | Moves 1 place to the right along the accumulators |
+| `-}` | Moves 1 place to the left along the accumulators |
 
 ## For loop
 
